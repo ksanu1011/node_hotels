@@ -1,6 +1,8 @@
 const mongoose = require("mongoose");
 
-const mongoDBURL = "mongodb://127.0.0.1:27017/hotels";
+// const mongoDBURL = "mongodb://127.0.0.1:27017/hotels";
+const mongoDBURL = process.env.DB_URL;
+
 
 mongoose.connect(mongoDBURL);
 
